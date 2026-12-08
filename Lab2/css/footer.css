@@ -1,0 +1,30 @@
+.footer {
+  background-color: var(--bg-card);
+  border-top: var(--border);
+  padding: var(--space-md) var(--space-lg);
+}
+
+.footer__inner {
+  max-width: var(--max-width);
+  margin-inline: auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--space-sm);
+  font-size: var(--text-sm);
+  color: var(--text-muted);
+}
+
+.footer__copy {
+  margin: 0;
+}
+
+.footer__link {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+.footer__link:hover {
+  text-decoration: underline;
+}

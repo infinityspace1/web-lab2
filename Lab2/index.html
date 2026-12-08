@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Новинний портал</title>
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body class="layout">
+  <header class="header layout__header">
+    <div class="header__inner">
+      <a class="logo" href="#">
+        <span class="logo__icon">НП</span>
+        <span class="logo__name">Новинний портал</span>
+      </a>
+
+      <nav class="nav" aria-label="Головна навігація">
+        <ul class="nav__list">
+          <li class="nav__item"><a class="nav__link nav__link--active" href="#">Головна</a></li>
+          <li class="nav__item"><a class="nav__link" href="#">Стрічка</a></li>
+          <li class="nav__item"><a class="nav__link" href="#">Аналітика</a></li>
+          <li class="nav__item"><a class="nav__link" href="#">Інтерв'ю</a></li>
+        </ul>
+      </nav>
+
+      <div class="header__actions">
+        <button class="btn btn--outline" type="button">Пошук</button>
+        <button class="btn btn--primary" type="button">Підписатися</button>
+      </div>
+    </div>
+  </header>
+
+  <aside class="sidebar layout__sidebar" aria-label="Рубрики новин">
+    <h2 class="sidebar__title">Рубрики</h2>
+    <ul class="topics">
+      <li class="topics__item"><a class="topics__link topics__link--active" href="#">Усі новини</a></li>
+      <li class="topics__item"><a class="topics__link" href="#">Технології</a></li>
+      <li class="topics__item"><a class="topics__link" href="#">Економіка</a></li>
+      <li class="topics__item"><a class="topics__link" href="#">Наука</a></li>
+      <li class="topics__item"><a class="topics__link" href="#">Культура</a></li>
+      <li class="topics__item"><a class="topics__link" href="#">Спорт</a></li>
+    </ul>
+  </aside>
+
+  <main class="main layout__main">
+    <h1 class="main__title">Останні публікації</h1>
+
+    <div class="news-list">
+      <article class="card card--featured">
+        <img class="card__img" src="https://picsum.photos/seed/news1/600/360" alt="Ілюстрація до новини про штучний інтелект" width="600" height="360">
+        <div class="card__content">
+          <span class="card__category">Технології</span>
+          <h2 class="card__title">Нове покоління мовних моделей у розробці ПЗ</h2>
+          <p class="card__text">Огляд ключових інструментів автоматизації кодування та їхній вплив на роботу команд у 2026 році.</p>
+          <a class="card__link" href="#">Читати далі &rarr;</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <img class="card__img" src="https://picsum.photos/seed/news2/600/360" alt="Сонячні панелі на даху" width="600" height="360" loading="lazy">
+        <div class="card__content">
+          <span class="card__category">Економіка</span>
+          <h2 class="card__title">Відновлювана енергетика досягла нового рекорду</h2>
+          <p class="card__text">Частка сонячних та вітрових електростанцій у загальному енергобалансі продовжує стабільно зростати.</p>
+          <a class="card__link" href="#">Читати далі &rarr;</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <img class="card__img" src="https://picsum.photos/seed/news3/600/360" alt="Орбітальний телескоп у космосі" width="600" height="360" loading="lazy">
+        <div class="card__content">
+          <span class="card__category">Наука</span>
+          <h2 class="card__title">Астрономи виявили екзопланету з ознаками води</h2>
+          <p class="card__text">Спектральний аналіз атмосфери підтвердив наявність водяної пари на відстані 120 світлових років.</p>
+          <a class="card__link" href="#">Читати далі &rarr;</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <img class="card__img" src="https://picsum.photos/seed/news4/600/360" alt="Виставкова зала музею" width="600" height="360" loading="lazy">
+        <div class="card__content">
+          <span class="card__category">Культура</span>
+          <h2 class="card__title">Цифрові архіви музеїв відкрили вільний доступ</h2>
+          <p class="card__text">Понад п'ятдесят тисяч оцифрованих експонатів доступні для перегляду у високій роздільній здатності.</p>
+          <a class="card__link" href="#">Читати далі &rarr;</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <img class="card__img" src="https://picsum.photos/seed/news5/600/360" alt="Швидкісний електропоїзд" width="600" height="360" loading="lazy">
+        <div class="card__content">
+          <span class="card__category">Економіка</span>
+          <h2 class="card__title">Запуск нових швидкісних залізничних маршрутів</h2>
+          <p class="card__text">Сучасні потяги скоротять час у дорозі між великими містами на третину завдяки оновленню колій.</p>
+          <a class="card__link" href="#">Читати далі &rarr;</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <img class="card__img" src="https://picsum.photos/seed/news6/600/360" alt="Лабораторія біотехнологій" width="600" height="360" loading="lazy">
+        <div class="card__content">
+          <span class="card__category">Наука</span>
+          <h2 class="card__title">Прорив у швидкій діагностиці захворювань</h2>
+          <p class="card__text">Нові біосенсори дозволяють виявляти маркери на ранніх стадіях аналізу за лічені хвилини.</p>
+          <a class="card__link" href="#">Читати далі &rarr;</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <img class="card__img" src="https://picsum.photos/seed/news7/600/360" alt="Легкоатлетичний стадіон" width="600" height="360" loading="lazy">
+        <div class="card__content">
+          <span class="card__category">Спорт</span>
+          <h2 class="card__title">Підсумки чемпіонату Європи з легкої атлетики</h2>
+          <p class="card__text">Національна збірна здобула шість нагород та оновила два рекорди турніру в естафеті.</p>
+          <a class="card__link" href="#">Читати далі &rarr;</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <img class="card__img" src="https://picsum.photos/seed/news8/600/360" alt="Серверна кімната дата-центру" width="600" height="360" loading="lazy">
+        <div class="card__content">
+          <span class="card__category">Технології</span>
+          <h2 class="card__title">Оновлені стандарти захисту даних у хмарі</h2>
+          <p class="card__text">Експерти пояснюють, які криптографічні протоколи стануть обов'язковими вже цього року.</p>
+          <a class="card__link" href="#">Читати далі &rarr;</a>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <footer class="footer layout__footer">
+    <div class="footer__inner">
+      <p class="footer__copy">&copy; 2026 Новинний портал. Усі права захищено.</p>
+      <a class="footer__link" href="#">Редакційна політика</a>
+    </div>
+  </footer>
+
+</body>
+</html>

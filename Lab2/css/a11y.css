@@ -1,0 +1,26 @@
+.logo:focus-visible,
+.nav__link:focus-visible,
+.btn:focus-visible,
+.topics__link:focus-visible,
+.card__link:focus-visible,
+.footer__link:focus-visible {
+  outline: 3px solid var(--focus-color);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .nav__link,
+  .btn,
+  .topics__link,
+  .card,
+  .card__link {
+    transition: none;
+  }
+
+  .nav__link:hover,
+  .btn:hover,
+  .topics__link:hover,
+  .card:hover {
+    transform: none;
+  }
+}
